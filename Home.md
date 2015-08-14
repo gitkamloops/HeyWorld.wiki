@@ -2,7 +2,8 @@
 
 ##Rules
 
-1. test
+1. Test
+1. ing
 
 
 
