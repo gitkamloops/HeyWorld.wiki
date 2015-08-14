@@ -2,8 +2,8 @@
 
 ##Rules
 
-1. Test
-1. ing
+1. Make HeyWorld better not worse
+
 
 
 
