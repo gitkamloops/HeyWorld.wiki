@@ -2,7 +2,7 @@
 
 ##Rules
 
-1Make it better not worse
+1 - Make it better not worse
 
 
 
